@@ -1,14 +1,30 @@
-# Welcome to your Lovable project
+# Midnight Brand Storytellers
+
+Build a modern, premium website for a digital marketing agency.
+
+Pages: Home, About, Portfolio, Contact.
+
+Contact Form: First Name, Last Name, Phone Number, Brand Name, Business Industry, and Services Required (multi-select).
+
+Services: Graphic Design, Web Development, Video Editing, Filmmaking, Community Management, Consulting.
+
+Design: Dark theme, black and blue color palette, modern UI, clean typography, smooth animations, responsive design.
+
+Languages: Arabic and English with a language switcher. Support RTL for Arabic and LTR for English.
+
+Create a professional, visually striking website with a premium digital agency aesthetic.
 
 This project was built with [Lovable](https://lovable.dev).
 
+**Live app**: https://midnight-brand-storytellers.lovable.app
+
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/6140dacd-9b1a-4be8-bcb5-5532bac4e9b4).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +36,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
