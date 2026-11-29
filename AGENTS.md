@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- All UI copy lives in src/lib/i18n.tsx (en + ar dictionaries); LanguageProvider sets html lang/dir. Why: one place for bilingual RTL/LTR content.
+- Contact form inserts from the browser into contact_submissions (anon insert-only RLS, no reads). Why: no server logic needed; submissions stay private.
